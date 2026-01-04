@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Everyday Life Organizer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Everyday Life Organizer</h1>
+      <p>Keep your day, tasks, and notes in one simple place.</p>
+      <nav class="app-nav">
+        <a href="index.html" aria-current="page">Today</a>
+        <a href="calendar.html">Calendar</a>
+      </nav>
+      <div class="auth-bar">
+        <form id="auth-form" class="auth-form">
+          <label for="username-input" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="username-input"
+            placeholder="Enter email address"
+            autocomplete="off"
+          />
+          <button type="submit">Sign in</button>
+          <button type="button" id="sign-out-button">Sign out</button>
+        </form>
+        <p id="current-user-label" class="current-user-label"></p>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel" id="today-panel">
+        <h2>Today</h2>
+        <p class="date" id="today-date"></p>
+        <textarea id="today-plan" placeholder="Outline your top 3 priorities, appointments, or focus for today..."></textarea>
+      </section>
+
+      <section class="panel" id="tasks-panel">
+        <h2>Tasks</h2>
+        <form id="task-form">
+          <input
+            type="text"
+            id="task-input"
+            placeholder="Add a new task..."
+            autocomplete="off"
+          />
+          <button type="submit">Add</button>
+        </form>
+        <ul id="task-list"></ul>
+      </section>
+
+      <section class="panel" id="notes-panel">
+        <h2>Notes</h2>
+        <textarea id="notes" placeholder="Quick notes, ideas, or reminders..."></textarea>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <small>Data is stored in your browser so it stays on this device.</small>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

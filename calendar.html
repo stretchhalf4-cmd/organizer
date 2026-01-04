@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Everyday Life Organizer - Calendar</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Everyday Life Organizer</h1>
+      <p>See your month at a glance.</p>
+      <nav class="app-nav">
+        <a href="index.html">Today</a>
+        <a href="calendar.html" aria-current="page">Calendar</a>
+      </nav>
+      <div class="auth-bar">
+        <form id="auth-form" class="auth-form">
+          <label for="username-input" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="username-input"
+            placeholder="Enter email address"
+            autocomplete="off"
+          />
+          <button type="submit">Sign in</button>
+          <button type="button" id="sign-out-button">Sign out</button>
+        </form>
+        <p id="current-user-label" class="current-user-label"></p>
+      </div>
+    </header>
+
+    <main class="layout calendar-layout">
+      <section class="panel calendar-panel">
+        <div class="calendar-header">
+          <button id="prev-month" type="button" aria-label="Previous month">&#x2039;</button>
+          <h2 id="calendar-month-year"></h2>
+          <button id="next-month" type="button" aria-label="Next month">&#x203A;</button>
+        </div>
+        <div class="calendar-grid" id="calendar-grid"></div>
+        <div class="calendar-notes">
+          <h3 id="selected-date-label">Select a day to add notes</h3>
+          <textarea id="selected-date-notes" placeholder="Notes for this day..."></textarea>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <small>Data is stored in your browser so it stays on this device.</small>
+    </footer>
+
+    <script src="calendar.js"></script>
+  </body>
+</html>
